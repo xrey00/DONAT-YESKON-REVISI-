@@ -1,0 +1,98 @@
+/* ============================================================
+   halaman.css  |  Tambahan untuk versi 5 halaman
+   Dimuat SETELAH style.css. Tidak mengubah style.css milikmu,
+   hanya menyesuaikan ukuran agar tiap halaman terlihat penuh.
+   ============================================================ */
+
+/* Footer selalu di dasar layar */
+body{min-height:100vh;display:flex;flex-direction:column}
+main{flex:1;display:flex;flex-direction:column}
+main > section{flex:1}
+
+/* ---------- HOME ---------- */
+.hero{min-height:540px;gap:40px;padding:50px 5% 46px}
+.hero-copy{max-width:600px}
+.pill{padding:5px 18px;font-size:14px}
+.hero h1{font:800 clamp(46px,5.5vw,72px)/.98 'Playfair Display',serif;margin:14px 0}
+.hero h3{font-size:22px;margin:14px 0 10px}
+.hero-copy p{font-size:15px;line-height:1.6;margin:10px 0;max-width:560px}
+.primary-btn{margin-top:12px;padding:13px 30px;font-size:16px}
+.hero-art > img{height:420px}
+.flavor-sticker{width:150px;height:130px;font-size:19px}
+.float-heart{font-size:42px}
+
+/* ---------- MENU ---------- */
+.menu-section{padding:50px 5% 60px}
+.section-title{margin-bottom:28px}
+.section-title h2{font-size:clamp(28px,3.5vw,40px)}
+.section-title p{font-size:15px;line-height:1.55;margin:6px auto}
+.menu-grid{grid-template-columns:repeat(2,1fr);gap:20px;max-width:1100px}
+.menu-card{grid-template-columns:44% 56%;min-height:185px;padding:13px;border-radius:20px}
+.menu-card img{height:160px;border-radius:16px}
+.menu-info{padding:5px 12px}
+.menu-info h3{font-size:18px;padding:4px 12px}
+.menu-info p{font-size:14px;line-height:1.45;margin:9px 0}
+.menu-info b{font-size:15px;padding:6px 20px}
+.menu-footer{font-size:15px;max-width:800px;margin:22px auto 0}
+.menu-footer + .menu-footer{margin-top:8px;font-weight:600}
+
+/* ---------- TENTANG KAMI (foto + cerita) ---------- */
+.story-team.duo{grid-template-columns:.9fr 1.2fr;gap:50px;padding:56px 7%}
+.duo .story-photo img{height:400px}
+.duo .story-copy h2{font-size:clamp(28px,3.5vw,40px)}
+.duo .story-copy h4{font-size:18px;margin:6px 0 10px}
+.duo .story-copy p{font-size:15px;line-height:1.6;margin:9px 0}
+.duo .handwritten{font-size:22px;margin-top:14px}
+
+/* ---------- PENGELOLA (hanya tim) ---------- */
+.story-team.single{grid-template-columns:1fr;padding:56px 7%}
+.single .team-copy{max-width:1000px;margin:0 auto}
+.single .team-copy h2{font-size:clamp(28px,3.5vw,40px)}
+.single .team-copy > p{font-size:15px;line-height:1.6;max-width:680px;margin:8px auto 12px}
+.single .team-grid{gap:20px;margin-top:30px}
+.single .team-grid article{gap:12px}
+.single .photo-slot{width:135px;height:135px;border-width:4px}
+.single .team-grid b{font-size:15px;padding:5px 20px;min-width:100px}
+.single .team-note{margin-top:26px;font-size:12px}
+
+/* ---------- REVIEW ---------- */
+.reviews{padding:50px 5% 60px}
+.reviews .section-title{margin-bottom:28px}
+.review-grid{gap:16px}
+.review-grid article{padding:22px 18px;border-radius:20px}
+.stars{font-size:22px}
+.review-grid p{font-size:15px;line-height:1.5;min-height:70px;margin:8px 0}
+.review-grid b{font-size:15px}
+.review-note{font-size:12px;margin-top:24px}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width:1050px){
+  .hero-art > img{height:340px}
+  .duo .story-photo img{height:320px}
+}
+
+@media (max-width:650px){
+  .hero{min-height:auto;padding:28px 20px}
+  .hero h1{font-size:47px}
+  .hero-art > img{height:230px}
+  .flavor-sticker{width:95px;height:90px;font-size:13px}
+
+  .menu-section{padding:30px 14px 40px}
+  .menu-grid{grid-template-columns:1fr}
+  .menu-card{grid-template-columns:42% 58%;min-height:140px}
+  .menu-card img{height:125px}
+  .menu-info h3{font-size:16px}
+  .menu-info p{font-size:12px}
+
+  .story-team.duo,
+  .story-team.single{grid-template-columns:1fr;padding:28px 18px 36px;gap:26px}
+  .duo .story-photo img{height:220px}
+  .duo .story-copy p{font-size:14px}
+
+  .single .team-grid{gap:5px}
+  .single .photo-slot{width:58px;height:58px}
+  .single .team-grid b{min-width:0;padding:3px 9px;font-size:10px}
+
+  .reviews{padding:30px 16px 40px}
+  .review-grid p{min-height:0}
+}
